@@ -12,8 +12,10 @@
   "dependencies": {
     "@mediapipe/camera_utils": "^0.3.1675466862",
     "@mediapipe/selfie_segmentation": "^0.1.1675465747",
+    "@timephy/rnnoise-wasm": "^1.0.0",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "wouter": "^3.9.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",
